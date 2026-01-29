@@ -1,0 +1,772 @@
+[
+    {
+        "crop": "가루쌀",
+        "crop_category": "식량작물",
+        "cultivationMode": "Paddy"
+    },
+    {
+        "crop": "가을배추",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "감귤",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "감자",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "감초",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "강낭콩",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "거베라",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "겉보리",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "결구상추양상추",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "고구마",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "고랭지배추",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "고추",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "곤드레",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "곰취",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "국화",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "귀리",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "글라디올러스",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "기장",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "꽃도라지",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "꽃사과나무",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "꽃호박",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "난",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "네트멜론",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "노랑느타리",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "녹두",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "논벼",
+        "crop_category": "식량작물",
+        "cultivationMode": "Paddy"
+    },
+    {
+        "crop": "느타리",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "느타리버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "느티만가닥버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "다래",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "단감",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "단옥수수",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "당귀",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "대추",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "대파",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "도라지",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "동부",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "들깨",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "딸기",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "땅콩",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "떫은감",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "마",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "마늘",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "만가닥버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "매실",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "맥문동",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "맥주보리",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "메밀",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "멜론",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "명이나물",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "무",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "무궁화",
+        "crop_category": "화훼",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "밀",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "박",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "배",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "배추",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "백합나리",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "벼",
+        "crop_category": "식량작물",
+        "cultivationMode": "Paddy"
+    },
+    {
+        "crop": "보리",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "복숭아",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "봄감자",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "부지갱이나물",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "분홍느타리",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "브로콜리녹색꽃양배추",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "블루베리",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "비모란",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "뽕나무",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "사과",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "산나물",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "산딸기",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "산마늘",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "산야초",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "산양삼",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "산취선인장",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "삽주백출",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "상추",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "새송이버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "소나무",
+        "crop_category": "화훼",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "수박",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "수수",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "심비디움",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "쌀보리",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "씀바귀",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "아까시재목버섯장수버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "아마릴리스",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "애기사과",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "야콘",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "양배추",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "양송이",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "양파",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "어성초",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "억새",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "여름감자",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "여름양송이",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "여주",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "오니소갈럼",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "오렌지",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "오미자",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "오이",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "오차드그라스",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "옥수수",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "와송",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "완두",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "왕송이",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "용담",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "원예작물",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "유채",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "이탈리안라이그라스",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "인삼",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "자두",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "자소엽",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "장류용콩",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "장미",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "전호나물",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "조",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "지황",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "차류",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "찰옥수수",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "참깨",
+        "crop_category": "특용작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "참다래키위다래",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "참외",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "철쭉",
+        "crop_category": "화훼",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "청보리",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "총체벼",
+        "crop_category": "식량작물",
+        "cultivationMode": "Paddy"
+    },
+    {
+        "crop": "취나물",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "카네이션",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "칼라",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "콩",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "콩나물콩",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "큰느타리",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "키위",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "토마토",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "톨페스큐",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "통일형벼",
+        "crop_category": "식량작물",
+        "cultivationMode": "Paddy"
+    },
+    {
+        "crop": "트리티케일라이밀",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "특수미",
+        "crop_category": "식량작물",
+        "cultivationMode": "Paddy"
+    },
+    {
+        "crop": "파",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "파프리카",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "팔레높시스호접란",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "팥",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "팬지",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "팽이버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "페튜니아",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "포도",
+        "crop_category": "과수",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "포인세티아",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "표고버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "풋고추",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "프리지어",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "한지마늘",
+        "crop_category": "채소",
+        "cultivationMode": "OpenField"
+    },
+    {
+        "crop": "호밀",
+        "crop_category": "식량작물",
+        "cultivationMode": "Upland"
+    },
+    {
+        "crop": "호박",
+        "crop_category": "채소",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "호접란",
+        "crop_category": "화훼",
+        "cultivationMode": "Facility"
+    },
+    {
+        "crop": "흰목이버섯",
+        "crop_category": "버섯",
+        "cultivationMode": "Facility"
+    }
+]

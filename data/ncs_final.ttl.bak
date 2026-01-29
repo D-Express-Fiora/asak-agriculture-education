@@ -1,0 +1,1488 @@
+@prefix ncs: <http://example.org/ncs/agriculture#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ncs:2401010101_22v3 a owl:Class ;
+    rdfs:label "01. 수도작 재배계획 수립"@ko ;
+    ncs:hasCode "2401010101_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010102_22v3 a owl:Class ;
+    rdfs:label "02. 수도작 경운 정지"@ko ;
+    ncs:hasCode "2401010102_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010104_22v4 a owl:Class ;
+    rdfs:label "04. 수도작 모내기 시비관리"@ko ;
+    ncs:hasCode "2401010104_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010105_22v3 a owl:Class ;
+    rdfs:label "05. 수도작 잡초방제"@ko ;
+    ncs:hasCode "2401010105_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010106_22v4 a owl:Class ;
+    rdfs:label "06. 수도작 병해충관리"@ko ;
+    ncs:hasCode "2401010106_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010107_22v3 a owl:Class ;
+    rdfs:label "07. 수도작 재해관리"@ko ;
+    ncs:hasCode "2401010107_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010108_22v4 a owl:Class ;
+    rdfs:label "08. 수도작 논 물 관리"@ko ;
+    ncs:hasCode "2401010108_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010109_22v3 a owl:Class ;
+    rdfs:label "09. 수도작 수확 후 관리"@ko ;
+    ncs:hasCode "2401010109_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010110_22v4 a owl:Class ;
+    rdfs:label "10. 수도작 경영관리"@ko ;
+    ncs:hasCode "2401010110_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010113_22v4 a owl:Class ;
+    rdfs:label "13. 수도작 인증관리"@ko ;
+    ncs:hasCode "2401010113_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010114_22v4 a owl:Class ;
+    rdfs:label "14. 수도작 파종 준비"@ko ;
+    ncs:hasCode "2401010114_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010115_22v4 a owl:Class ;
+    rdfs:label "15. 수도작 파종 관리"@ko ;
+    ncs:hasCode "2401010115_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010116_22v4 a owl:Class ;
+    rdfs:label "16. 수도작 직파 품종선택"@ko ;
+    ncs:hasCode "2401010116_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010117_22v4 a owl:Class ;
+    rdfs:label "17. 수도작 직파 파종 후 관리"@ko ;
+    ncs:hasCode "2401010117_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010118_22v4 a owl:Class ;
+    rdfs:label "18. 친환경 수도작 시비 잡초 관리"@ko ;
+    ncs:hasCode "2401010118_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010119_22v4 a owl:Class ;
+    rdfs:label "19. 친환경 수도작 농자재 이용"@ko ;
+    ncs:hasCode "2401010119_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._수도작재배 .
+
+ncs:2401010201_17v3 a owl:Class ;
+    rdfs:label "01. 전작물 수요조사"@ko ;
+    ncs:hasCode "2401010201_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010202_17v3 a owl:Class ;
+    rdfs:label "02. 전작 재배계획수립"@ko ;
+    ncs:hasCode "2401010202_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010203_17v3 a owl:Class ;
+    rdfs:label "03. 전작 토양관리"@ko ;
+    ncs:hasCode "2401010203_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010204_17v3 a owl:Class ;
+    rdfs:label "04. 전작 파종육묘관리"@ko ;
+    ncs:hasCode "2401010204_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010205_17v3 a owl:Class ;
+    rdfs:label "05. 전작 생육관리"@ko ;
+    ncs:hasCode "2401010205_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010208_17v3 a owl:Class ;
+    rdfs:label "08. 전작 시설농기자재관리"@ko ;
+    ncs:hasCode "2401010208_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010209_17v3 a owl:Class ;
+    rdfs:label "09. 전작 인증관리"@ko ;
+    ncs:hasCode "2401010209_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010210_17v3 a owl:Class ;
+    rdfs:label "10. 전작 경영관리"@ko ;
+    ncs:hasCode "2401010210_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010211_17v1 a owl:Class ;
+    rdfs:label "11. 전작 종묘관리"@ko ;
+    ncs:hasCode "2401010211_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010212_17v1 a owl:Class ;
+    rdfs:label "12. 전작 잡초관리"@ko ;
+    ncs:hasCode "2401010212_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010213_17v3 a owl:Class ;
+    rdfs:label "13. 전작 병해관리"@ko ;
+    ncs:hasCode "2401010213_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010214_17v3 a owl:Class ;
+    rdfs:label "14. 전작 충해관리"@ko ;
+    ncs:hasCode "2401010214_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010215_17v3 a owl:Class ;
+    rdfs:label "15. 전작 수확관리"@ko ;
+    ncs:hasCode "2401010215_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010216_17v3 a owl:Class ;
+    rdfs:label "16. 전작 생산물관리"@ko ;
+    ncs:hasCode "2401010216_17v3"^^xsd:string ;
+    rdfs:subClassOf ncs:02._전작재배 .
+
+ncs:2401010302_22v4 a owl:Class ;
+    rdfs:label "02. 채소재배포장 준비"@ko ;
+    ncs:hasCode "2401010302_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010306_22v4 a owl:Class ;
+    rdfs:label "06. 채소생리장해관리"@ko ;
+    ncs:hasCode "2401010306_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010308_14v2 a owl:Class ;
+    rdfs:label "08. 채소수확관리"@ko ;
+    ncs:hasCode "2401010308_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010309_14v2 a owl:Class ;
+    rdfs:label "09. 채소재배장비자재관리"@ko ;
+    ncs:hasCode "2401010309_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010311_16v3 a owl:Class ;
+    rdfs:label "11. 채소육묘 준비"@ko ;
+    ncs:hasCode "2401010311_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010312_16v3 a owl:Class ;
+    rdfs:label "12. 채소육묘"@ko ;
+    ncs:hasCode "2401010312_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010313_22v4 a owl:Class ;
+    rdfs:label "13. 채소 정식 포장관리"@ko ;
+    ncs:hasCode "2401010313_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010314_22v4 a owl:Class ;
+    rdfs:label "14. 채소재배관리"@ko ;
+    ncs:hasCode "2401010314_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010316_16v3 a owl:Class ;
+    rdfs:label "16. 채소 재배시설 설치"@ko ;
+    ncs:hasCode "2401010316_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010317_22v4 a owl:Class ;
+    rdfs:label "17. 채소 재배시설 관리"@ko ;
+    ncs:hasCode "2401010317_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010318_16v3 a owl:Class ;
+    rdfs:label "18. 채소 수경재배 준비"@ko ;
+    ncs:hasCode "2401010318_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010319_16v3 a owl:Class ;
+    rdfs:label "19. 채소 수경재배 관리"@ko ;
+    ncs:hasCode "2401010319_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010320_22v4 a owl:Class ;
+    rdfs:label "20. 채소 병해 관리"@ko ;
+    ncs:hasCode "2401010320_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010321_16v3 a owl:Class ;
+    rdfs:label "21. 채소 충해 관리"@ko ;
+    ncs:hasCode "2401010321_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010322_16v3 a owl:Class ;
+    rdfs:label "22. 채소 경영관리"@ko ;
+    ncs:hasCode "2401010322_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010323_16v3 a owl:Class ;
+    rdfs:label "23. 채소 인증관리"@ko ;
+    ncs:hasCode "2401010323_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._채소재배 .
+
+ncs:2401010401_20v3 a owl:Class ;
+    rdfs:label "01. 과원 조성"@ko ;
+    ncs:hasCode "2401010401_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010402_20v3 a owl:Class ;
+    rdfs:label "02. 과수 기상재해관리"@ko ;
+    ncs:hasCode "2401010402_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010403_20v3 a owl:Class ;
+    rdfs:label "03. 과수 영양번식"@ko ;
+    ncs:hasCode "2401010403_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010404_14v2 a owl:Class ;
+    rdfs:label "04. 과수 토양관리"@ko ;
+    ncs:hasCode "2401010404_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010405_14v2 a owl:Class ;
+    rdfs:label "05. 과수 정지전정"@ko ;
+    ncs:hasCode "2401010405_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010406_20v3 a owl:Class ;
+    rdfs:label "06. 과수 결실관리"@ko ;
+    ncs:hasCode "2401010406_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010407_20v3 a owl:Class ;
+    rdfs:label "07. 과수 생리장해관리"@ko ;
+    ncs:hasCode "2401010407_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010408_20v3 a owl:Class ;
+    rdfs:label "08. 과수 병해충잡초관리"@ko ;
+    ncs:hasCode "2401010408_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010409_14v2 a owl:Class ;
+    rdfs:label "09. 과수 수확후관리"@ko ;
+    ncs:hasCode "2401010409_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010410_14v2 a owl:Class ;
+    rdfs:label "10. 과수 유통관리"@ko ;
+    ncs:hasCode "2401010410_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010411_20v3 a owl:Class ;
+    rdfs:label "11. 과수 안전성관리"@ko ;
+    ncs:hasCode "2401010411_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010412_20v1 a owl:Class ;
+    rdfs:label "12. 과수 스마트팜 운영"@ko ;
+    ncs:hasCode "2401010412_20v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._과수재배 .
+
+ncs:2401010501_14v2 a owl:Class ;
+    rdfs:label "01. 화훼 재배계획 수립"@ko ;
+    ncs:hasCode "2401010501_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010502_20v3 a owl:Class ;
+    rdfs:label "02. 화훼 번식"@ko ;
+    ncs:hasCode "2401010502_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010503_20v3 a owl:Class ;
+    rdfs:label "03. 화훼 토양관리"@ko ;
+    ncs:hasCode "2401010503_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010504_20v3 a owl:Class ;
+    rdfs:label "04. 화훼 재배관리"@ko ;
+    ncs:hasCode "2401010504_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010505_14v2 a owl:Class ;
+    rdfs:label "05. 화훼 병해충관리"@ko ;
+    ncs:hasCode "2401010505_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010507_20v3 a owl:Class ;
+    rdfs:label "07. 화훼 개화조절"@ko ;
+    ncs:hasCode "2401010507_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010509_20v3 a owl:Class ;
+    rdfs:label "09. 화훼 수확 후 관리"@ko ;
+    ncs:hasCode "2401010509_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010510_20v3 a owl:Class ;
+    rdfs:label "10. 화훼 이용"@ko ;
+    ncs:hasCode "2401010510_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010511_20v3 a owl:Class ;
+    rdfs:label "11. 화훼 판매관리"@ko ;
+    ncs:hasCode "2401010511_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010512_20v3 a owl:Class ;
+    rdfs:label "12. 화훼 경영관리"@ko ;
+    ncs:hasCode "2401010512_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010513_20v3 a owl:Class ;
+    rdfs:label "13. 화훼재배 환경관리"@ko ;
+    ncs:hasCode "2401010513_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010514_20v1 a owl:Class ;
+    rdfs:label "14. 화훼 생리장해관리"@ko ;
+    ncs:hasCode "2401010514_20v1"^^xsd:string ;
+    rdfs:subClassOf ncs:05._화훼재배 .
+
+ncs:2401010602_22v3 a owl:Class ;
+    rdfs:label "02. 버섯배지조제"@ko ;
+    ncs:hasCode "2401010602_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010603_16v2 a owl:Class ;
+    rdfs:label "03. 버섯배지살균"@ko ;
+    ncs:hasCode "2401010603_16v2"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010604_16v2 a owl:Class ;
+    rdfs:label "04. 버섯종균접종"@ko ;
+    ncs:hasCode "2401010604_16v2"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010605_22v3 a owl:Class ;
+    rdfs:label "05. 버섯균배양관리"@ko ;
+    ncs:hasCode "2401010605_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010607_22v3 a owl:Class ;
+    rdfs:label "07. 버섯 수확후 관리"@ko ;
+    ncs:hasCode "2401010607_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010609_22v3 a owl:Class ;
+    rdfs:label "09. 버섯재배시설장비관리"@ko ;
+    ncs:hasCode "2401010609_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010611_22v3 a owl:Class ;
+    rdfs:label "11. 버섯 균주 관리"@ko ;
+    ncs:hasCode "2401010611_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010612_22v3 a owl:Class ;
+    rdfs:label "12. 버섯 종균 관리"@ko ;
+    ncs:hasCode "2401010612_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010613_16v2 a owl:Class ;
+    rdfs:label "13. 버섯 품종 육종"@ko ;
+    ncs:hasCode "2401010613_16v2"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010614_22v3 a owl:Class ;
+    rdfs:label "14. 버섯 생육환경 관리"@ko ;
+    ncs:hasCode "2401010614_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010615_22v3 a owl:Class ;
+    rdfs:label "15. 버섯 수확후배지 관리"@ko ;
+    ncs:hasCode "2401010615_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010616_22v3 a owl:Class ;
+    rdfs:label "16. 버섯 병해충 관리"@ko ;
+    ncs:hasCode "2401010616_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010617_16v2 a owl:Class ;
+    rdfs:label "17. 버섯 생리장해 관리"@ko ;
+    ncs:hasCode "2401010617_16v2"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010618_22v3 a owl:Class ;
+    rdfs:label "18. 버섯 인증관리"@ko ;
+    ncs:hasCode "2401010618_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010619_16v2 a owl:Class ;
+    rdfs:label "19. 버섯 경영관리"@ko ;
+    ncs:hasCode "2401010619_16v2"^^xsd:string ;
+    rdfs:subClassOf ncs:06._버섯재배 .
+
+ncs:2401010701_17v1 a owl:Class ;
+    rdfs:label "01. 특용작물 시장조사"@ko ;
+    ncs:hasCode "2401010701_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010702_17v1 a owl:Class ;
+    rdfs:label "02. 특용작물 재배계획수립"@ko ;
+    ncs:hasCode "2401010702_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010703_17v1 a owl:Class ;
+    rdfs:label "03. 특용작물 토양관리"@ko ;
+    ncs:hasCode "2401010703_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010704_17v1 a owl:Class ;
+    rdfs:label "04. 특용작물 시비관리"@ko ;
+    ncs:hasCode "2401010704_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010705_17v1 a owl:Class ;
+    rdfs:label "05. 특용작물 파종관리"@ko ;
+    ncs:hasCode "2401010705_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010706_17v1 a owl:Class ;
+    rdfs:label "06. 특용작물 육묘정식관리"@ko ;
+    ncs:hasCode "2401010706_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010707_17v1 a owl:Class ;
+    rdfs:label "07. 특용작물 생육관리"@ko ;
+    ncs:hasCode "2401010707_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010708_17v1 a owl:Class ;
+    rdfs:label "08. 특용작물 잡초관리"@ko ;
+    ncs:hasCode "2401010708_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010709_17v1 a owl:Class ;
+    rdfs:label "09. 특용작물 병해충관리"@ko ;
+    ncs:hasCode "2401010709_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010710_17v1 a owl:Class ;
+    rdfs:label "10. 특용작물 재해관리"@ko ;
+    ncs:hasCode "2401010710_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010711_17v1 a owl:Class ;
+    rdfs:label "11. 특용작물 수확관리"@ko ;
+    ncs:hasCode "2401010711_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010712_17v1 a owl:Class ;
+    rdfs:label "12. 특용작물 시설관리"@ko ;
+    ncs:hasCode "2401010712_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010713_17v1 a owl:Class ;
+    rdfs:label "13. 특용작물 농기자재관리"@ko ;
+    ncs:hasCode "2401010713_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010714_17v1 a owl:Class ;
+    rdfs:label "14. 특용작물 품질관리"@ko ;
+    ncs:hasCode "2401010714_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010715_17v1 a owl:Class ;
+    rdfs:label "15. 특용작물 인증관리"@ko ;
+    ncs:hasCode "2401010715_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010716_17v1 a owl:Class ;
+    rdfs:label "16. 특용작물 경영관리"@ko ;
+    ncs:hasCode "2401010716_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:07._특용작물재배 .
+
+ncs:2401010801_23v2 a owl:Class ;
+    rdfs:label "01. 시설원예 영농계획수립"@ko ;
+    ncs:hasCode "2401010801_23v2"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010802_23v2 a owl:Class ;
+    rdfs:label "02. 시설원예 시설계획수립"@ko ;
+    ncs:hasCode "2401010802_23v2"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010803_17v1 a owl:Class ;
+    rdfs:label "03. 시설원예 시설설치"@ko ;
+    ncs:hasCode "2401010803_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010804_23v2 a owl:Class ;
+    rdfs:label "04. 시설원예 시설관리"@ko ;
+    ncs:hasCode "2401010804_23v2"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010805_17v1 a owl:Class ;
+    rdfs:label "05. 시설원예 복합환경관리"@ko ;
+    ncs:hasCode "2401010805_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010806_17v1 a owl:Class ;
+    rdfs:label "06. 시설원예 수경재배관리"@ko ;
+    ncs:hasCode "2401010806_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010807_23v2 a owl:Class ;
+    rdfs:label "07. 시설원예 병해충관리"@ko ;
+    ncs:hasCode "2401010807_23v2"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010808_17v1 a owl:Class ;
+    rdfs:label "08. 시설원예 생리장해관리"@ko ;
+    ncs:hasCode "2401010808_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010809_17v1 a owl:Class ;
+    rdfs:label "09. 시설원예 공정육묘관리"@ko ;
+    ncs:hasCode "2401010809_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010810_23v2 a owl:Class ;
+    rdfs:label "10. 시설원예 스마트팜운영"@ko ;
+    ncs:hasCode "2401010810_23v2"^^xsd:string ;
+    rdfs:subClassOf ncs:08._시설원예 .
+
+ncs:2401010901_22v2 a owl:Class ;
+    rdfs:label "01. 유기재배 준비"@ko ;
+    ncs:hasCode "2401010901_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010902_22v2 a owl:Class ;
+    rdfs:label "02. 유기재배 토양관리"@ko ;
+    ncs:hasCode "2401010902_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010903_17v1 a owl:Class ;
+    rdfs:label "03. 유기재배 종자 종묘관리"@ko ;
+    ncs:hasCode "2401010903_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010904_22v2 a owl:Class ;
+    rdfs:label "04. 유기재배 생육관리"@ko ;
+    ncs:hasCode "2401010904_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010905_17v1 a owl:Class ;
+    rdfs:label "05. 유기재배 잡초관리"@ko ;
+    ncs:hasCode "2401010905_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010906_22v2 a owl:Class ;
+    rdfs:label "06. 유기재배 병해관리"@ko ;
+    ncs:hasCode "2401010906_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010907_22v2 a owl:Class ;
+    rdfs:label "07. 유기재배 충해관리"@ko ;
+    ncs:hasCode "2401010907_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010908_22v2 a owl:Class ;
+    rdfs:label "08. 유기재배 수확관리"@ko ;
+    ncs:hasCode "2401010908_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010909_22v2 a owl:Class ;
+    rdfs:label "09. 유기재배 농자재 제조"@ko ;
+    ncs:hasCode "2401010909_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010910_22v2 a owl:Class ;
+    rdfs:label "10. 유기재배 경영관리"@ko ;
+    ncs:hasCode "2401010910_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401010911_22v2 a owl:Class ;
+    rdfs:label "11. 유기재배 인증관리"@ko ;
+    ncs:hasCode "2401010911_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:09._유기재배 .
+
+ncs:2401020101_20v3 a owl:Class ;
+    rdfs:label "01. 작물생산현황분석"@ko ;
+    ncs:hasCode "2401020101_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020102_20v3 a owl:Class ;
+    rdfs:label "02. 종자산업구조분석"@ko ;
+    ncs:hasCode "2401020102_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020103_20v3 a owl:Class ;
+    rdfs:label "03. 종자산업현황분석"@ko ;
+    ncs:hasCode "2401020103_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020104_20v3 a owl:Class ;
+    rdfs:label "04. 종자수출입현황분석"@ko ;
+    ncs:hasCode "2401020104_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020105_20v3 a owl:Class ;
+    rdfs:label "05. 종자수요예측"@ko ;
+    ncs:hasCode "2401020105_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020106_20v3 a owl:Class ;
+    rdfs:label "06. 종자기술분석"@ko ;
+    ncs:hasCode "2401020106_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020107_20v3 a owl:Class ;
+    rdfs:label "07. 종자법령제도검토"@ko ;
+    ncs:hasCode "2401020107_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020108_20v3 a owl:Class ;
+    rdfs:label "08. 종자산업설비분석"@ko ;
+    ncs:hasCode "2401020108_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020109_20v3 a owl:Class ;
+    rdfs:label "09. 종자산업경영분석"@ko ;
+    ncs:hasCode "2401020109_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._종자계획 .
+
+ncs:2401020201_24v5 a owl:Class ;
+    rdfs:label "01. 육종계획수립"@ko ;
+    ncs:hasCode "2401020201_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020203_24v5 a owl:Class ;
+    rdfs:label "03. 도입육종실행관리"@ko ;
+    ncs:hasCode "2401020203_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020211_24v5 a owl:Class ;
+    rdfs:label "11. 품종등록 유지관리"@ko ;
+    ncs:hasCode "2401020211_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020212_24v5 a owl:Class ;
+    rdfs:label "12. 유전자원수집평가관리"@ko ;
+    ncs:hasCode "2401020212_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020213_18v4 a owl:Class ;
+    rdfs:label "13. 유전자원재배보존관리"@ko ;
+    ncs:hasCode "2401020213_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020214_24v5 a owl:Class ;
+    rdfs:label "14. 인공교배실행관리"@ko ;
+    ncs:hasCode "2401020214_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020215_18v4 a owl:Class ;
+    rdfs:label "15. 교배육종실행관리"@ko ;
+    ncs:hasCode "2401020215_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020216_18v4 a owl:Class ;
+    rdfs:label "16. 원연교배육종실행관리"@ko ;
+    ncs:hasCode "2401020216_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020217_18v4 a owl:Class ;
+    rdfs:label "17. 영양번식작물육종실행관리"@ko ;
+    ncs:hasCode "2401020217_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020218_18v4 a owl:Class ;
+    rdfs:label "18. 자식성잡종강세육종실행관리"@ko ;
+    ncs:hasCode "2401020218_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020219_18v4 a owl:Class ;
+    rdfs:label "19. 타식성잡종강세육종실행관리"@ko ;
+    ncs:hasCode "2401020219_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020221_18v4 a owl:Class ;
+    rdfs:label "21. 돌연변이육종 실행관리"@ko ;
+    ncs:hasCode "2401020221_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020222_18v4 a owl:Class ;
+    rdfs:label "22. 반수체육종실행관리"@ko ;
+    ncs:hasCode "2401020222_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020223_18v4 a owl:Class ;
+    rdfs:label "23. 배수체육종 실행관리"@ko ;
+    ncs:hasCode "2401020223_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020225_24v5 a owl:Class ;
+    rdfs:label "25. 분자표지육종 실행관리"@ko ;
+    ncs:hasCode "2401020225_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020227_24v5 a owl:Class ;
+    rdfs:label "27. 형질전환육종 실행관리"@ko ;
+    ncs:hasCode "2401020227_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020228_24v5 a owl:Class ;
+    rdfs:label "28. 육성계통 특성검정"@ko ;
+    ncs:hasCode "2401020228_24v5"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020229_18v4 a owl:Class ;
+    rdfs:label "29. 선발계통 성능검정"@ko ;
+    ncs:hasCode "2401020229_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020230_24v2 a owl:Class ;
+    rdfs:label "30. 육종재료 보존관리"@ko ;
+    ncs:hasCode "2401020230_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020231_18v1 a owl:Class ;
+    rdfs:label "31. 육종포장 재배관리"@ko ;
+    ncs:hasCode "2401020231_18v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020232_24v2 a owl:Class ;
+    rdfs:label "32. 생명공학육종준비관리"@ko ;
+    ncs:hasCode "2401020232_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._육종 .
+
+ncs:2401020301_20v5 a owl:Class ;
+    rdfs:label "01. 종자생산계획"@ko ;
+    ncs:hasCode "2401020301_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020302_20v5 a owl:Class ;
+    rdfs:label "02. 씨앗생산포장 선정"@ko ;
+    ncs:hasCode "2401020302_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020305_20v5 a owl:Class ;
+    rdfs:label "05. 씨앗생산포장 검사"@ko ;
+    ncs:hasCode "2401020305_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020308_20v5 a owl:Class ;
+    rdfs:label "08. 씨앗 부가가치 제고"@ko ;
+    ncs:hasCode "2401020308_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020314_18v4 a owl:Class ;
+    rdfs:label "14. 씨앗 생산 재배계획 및 모본육묘"@ko ;
+    ncs:hasCode "2401020314_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020315_18v4 a owl:Class ;
+    rdfs:label "15. 씨앗생산포장 재배관리"@ko ;
+    ncs:hasCode "2401020315_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020316_20v5 a owl:Class ;
+    rdfs:label "16. 씨앗생산포장 결실관리"@ko ;
+    ncs:hasCode "2401020316_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020317_18v4 a owl:Class ;
+    rdfs:label "17. 씨앗 유전순도 확보"@ko ;
+    ncs:hasCode "2401020317_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020318_18v4 a owl:Class ;
+    rdfs:label "18. 씨앗 수확"@ko ;
+    ncs:hasCode "2401020318_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020319_20v5 a owl:Class ;
+    rdfs:label "19. 씨앗 현장조제"@ko ;
+    ncs:hasCode "2401020319_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020320_20v5 a owl:Class ;
+    rdfs:label "20. 씨앗 수납정선"@ko ;
+    ncs:hasCode "2401020320_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020321_20v5 a owl:Class ;
+    rdfs:label "21. 씨앗 저장·포장·출하관리"@ko ;
+    ncs:hasCode "2401020321_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020322_18v4 a owl:Class ;
+    rdfs:label "22. 씨앗 생리적 특성 검사"@ko ;
+    ncs:hasCode "2401020322_18v4"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020323_20v5 a owl:Class ;
+    rdfs:label "23. 씨앗 순도 및 건전도 검사"@ko ;
+    ncs:hasCode "2401020323_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020328_20v2 a owl:Class ;
+    rdfs:label "28. 조직배양묘 생산"@ko ;
+    ncs:hasCode "2401020328_20v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020329_20v2 a owl:Class ;
+    rdfs:label "29. 묘목 모본포장 조성관리"@ko ;
+    ncs:hasCode "2401020329_20v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020330_20v5 a owl:Class ;
+    rdfs:label "30. 묘목 생산"@ko ;
+    ncs:hasCode "2401020330_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020331_20v5 a owl:Class ;
+    rdfs:label "31. 묘목 수확-저장-출하"@ko ;
+    ncs:hasCode "2401020331_20v5"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020332_20v2 a owl:Class ;
+    rdfs:label "32. 영양체묘 모본 확보 유지관리"@ko ;
+    ncs:hasCode "2401020332_20v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020333_20v2 a owl:Class ;
+    rdfs:label "33. 영양체묘 생산"@ko ;
+    ncs:hasCode "2401020333_20v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020334_20v2 a owl:Class ;
+    rdfs:label "34. 영양체묘 수확‧저장‧출하"@ko ;
+    ncs:hasCode "2401020334_20v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._종자생산 .
+
+ncs:2401020401_22v3 a owl:Class ;
+    rdfs:label "01. 종자유통사업계획수립"@ko ;
+    ncs:hasCode "2401020401_22v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020411_22v4 a owl:Class ;
+    rdfs:label "11. 품종적응성 관리"@ko ;
+    ncs:hasCode "2401020411_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020412_16v3 a owl:Class ;
+    rdfs:label "12. 시장개발 유통전략 수립"@ko ;
+    ncs:hasCode "2401020412_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020413_16v3 a owl:Class ;
+    rdfs:label "13. 종자홍보물 활용"@ko ;
+    ncs:hasCode "2401020413_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020414_16v3 a owl:Class ;
+    rdfs:label "14. 재배매뉴얼 작성"@ko ;
+    ncs:hasCode "2401020414_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020415_16v3 a owl:Class ;
+    rdfs:label "15. 종자판매 관리"@ko ;
+    ncs:hasCode "2401020415_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020416_22v4 a owl:Class ;
+    rdfs:label "16. 공공기관 보급종자 관리"@ko ;
+    ncs:hasCode "2401020416_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020419_16v3 a owl:Class ;
+    rdfs:label "19. 종자민원 관리"@ko ;
+    ncs:hasCode "2401020419_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020420_16v3 a owl:Class ;
+    rdfs:label "20. 판매 후 재배환경 대응관리"@ko ;
+    ncs:hasCode "2401020420_16v3"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020423_22v4 a owl:Class ;
+    rdfs:label "23. 종자유통 현황조사"@ko ;
+    ncs:hasCode "2401020423_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020424_22v4 a owl:Class ;
+    rdfs:label "24. 종자수출 업무관리"@ko ;
+    ncs:hasCode "2401020424_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401020425_22v4 a owl:Class ;
+    rdfs:label "25. 종자유통 법규업무 관리"@ko ;
+    ncs:hasCode "2401020425_22v4"^^xsd:string ;
+    rdfs:subClassOf ncs:04._종자유통보급 .
+
+ncs:2401030101_14v1 a owl:Class ;
+    rdfs:label "01. 농촌 공동체 소통"@ko ;
+    ncs:hasCode "2401030101_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030102_14v1 a owl:Class ;
+    rdfs:label "02. 농촌체험상품 시장분석"@ko ;
+    ncs:hasCode "2401030102_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030103_14v1 a owl:Class ;
+    rdfs:label "03. 농촌체험상품 자원발굴조사"@ko ;
+    ncs:hasCode "2401030103_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030104_14v1 a owl:Class ;
+    rdfs:label "04. 농촌체험상품 기획"@ko ;
+    ncs:hasCode "2401030104_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030105_14v1 a owl:Class ;
+    rdfs:label "05. 농촌체험상품 개발전략 수립"@ko ;
+    ncs:hasCode "2401030105_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030106_14v1 a owl:Class ;
+    rdfs:label "06. 농촌체험상품 사업성분석"@ko ;
+    ncs:hasCode "2401030106_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030107_14v1 a owl:Class ;
+    rdfs:label "07. 농촌체험상품 마케팅"@ko ;
+    ncs:hasCode "2401030107_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030108_14v1 a owl:Class ;
+    rdfs:label "08. 농촌체험상품 실행전략 수립"@ko ;
+    ncs:hasCode "2401030108_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030109_14v1 a owl:Class ;
+    rdfs:label "09. 농촌체험 공간 시설 개발"@ko ;
+    ncs:hasCode "2401030109_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030110_14v1 a owl:Class ;
+    rdfs:label "10. 농촌체험상품 평가개선"@ko ;
+    ncs:hasCode "2401030110_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._농촌체험상품개발 .
+
+ncs:2401030201_14v1 a owl:Class ;
+    rdfs:label "01. 농촌체험시설운영계획수립"@ko ;
+    ncs:hasCode "2401030201_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030202_14v1 a owl:Class ;
+    rdfs:label "02. 농촌체험시설환경관리"@ko ;
+    ncs:hasCode "2401030202_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030203_14v1 a owl:Class ;
+    rdfs:label "03. 농촌체험프로그램운영관리"@ko ;
+    ncs:hasCode "2401030203_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030204_14v1 a owl:Class ;
+    rdfs:label "04. 농촌체험시설안전관리"@ko ;
+    ncs:hasCode "2401030204_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030205_14v1 a owl:Class ;
+    rdfs:label "05. 농촌체험시설인력관리"@ko ;
+    ncs:hasCode "2401030205_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030206_14v1 a owl:Class ;
+    rdfs:label "06. 농촌체험시설홍보고객관리"@ko ;
+    ncs:hasCode "2401030206_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030207_14v1 a owl:Class ;
+    rdfs:label "07. 농촌체험시설재무회계관리"@ko ;
+    ncs:hasCode "2401030207_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030208_14v1 a owl:Class ;
+    rdfs:label "08. 농촌체험시설서비스품질관리"@ko ;
+    ncs:hasCode "2401030208_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030209_14v1 a owl:Class ;
+    rdfs:label "09. 농촌체험시설행정업무관리"@ko ;
+    ncs:hasCode "2401030209_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030210_14v1 a owl:Class ;
+    rdfs:label "10. 농촌체험시설성과관리"@ko ;
+    ncs:hasCode "2401030210_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._농촌체험시설운영 .
+
+ncs:2401030301_20v3 a owl:Class ;
+    rdfs:label "01. 농업환경요소 정보수집 분석"@ko ;
+    ncs:hasCode "2401030301_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030302_20v3 a owl:Class ;
+    rdfs:label "02. 영농기술 환경영향 분석"@ko ;
+    ncs:hasCode "2401030302_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030303_14v2 a owl:Class ;
+    rdfs:label "03. 농업자재 특성 분석"@ko ;
+    ncs:hasCode "2401030303_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030304_20v3 a owl:Class ;
+    rdfs:label "04. 농업환경 관리계획 수립"@ko ;
+    ncs:hasCode "2401030304_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030305_14v2 a owl:Class ;
+    rdfs:label "05. 농경지 토양환경 관리"@ko ;
+    ncs:hasCode "2401030305_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030306_14v2 a owl:Class ;
+    rdfs:label "06. 농경지 물 관리"@ko ;
+    ncs:hasCode "2401030306_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030307_14v2 a owl:Class ;
+    rdfs:label "07. 작물영양장애 발생 대응관리"@ko ;
+    ncs:hasCode "2401030307_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030308_14v2 a owl:Class ;
+    rdfs:label "08. 작물병해충 발생 대응관리"@ko ;
+    ncs:hasCode "2401030308_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030309_20v3 a owl:Class ;
+    rdfs:label "09. 기상재해 대응관리"@ko ;
+    ncs:hasCode "2401030309_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030310_14v2 a owl:Class ;
+    rdfs:label "10. 친환경농산물 생산 환경관리"@ko ;
+    ncs:hasCode "2401030310_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030311_14v2 a owl:Class ;
+    rdfs:label "11. 농업환경 보전관리"@ko ;
+    ncs:hasCode "2401030311_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030312_20v3 a owl:Class ;
+    rdfs:label "12. 농축산 부산물 관리"@ko ;
+    ncs:hasCode "2401030312_20v3"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030313_14v2 a owl:Class ;
+    rdfs:label "13. 농업환경 개선효과 분석 평가"@ko ;
+    ncs:hasCode "2401030313_14v2"^^xsd:string ;
+    rdfs:subClassOf ncs:03._농업환경개선 .
+
+ncs:2401030401_16v1 a owl:Class ;
+    rdfs:label "01. 농산물 생산 수확 관리 지원"@ko ;
+    ncs:hasCode "2401030401_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030402_16v1 a owl:Class ;
+    rdfs:label "02. 농산물 확보체계 구축"@ko ;
+    ncs:hasCode "2401030402_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030403_22v2 a owl:Class ;
+    rdfs:label "03. 농산물 수확 후 처리"@ko ;
+    ncs:hasCode "2401030403_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030404_16v1 a owl:Class ;
+    rdfs:label "04. 농산물 저장"@ko ;
+    ncs:hasCode "2401030404_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030405_16v1 a owl:Class ;
+    rdfs:label "05. 농산물 선별"@ko ;
+    ncs:hasCode "2401030405_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030406_16v1 a owl:Class ;
+    rdfs:label "06. 신선편이 농산물 가공"@ko ;
+    ncs:hasCode "2401030406_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030407_16v1 a owl:Class ;
+    rdfs:label "07. 농산물 포장"@ko ;
+    ncs:hasCode "2401030407_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030408_22v2 a owl:Class ;
+    rdfs:label "08. 농산물 표시"@ko ;
+    ncs:hasCode "2401030408_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030409_22v2 a owl:Class ;
+    rdfs:label "09. 농산물 안전성 관리"@ko ;
+    ncs:hasCode "2401030409_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030410_16v1 a owl:Class ;
+    rdfs:label "10. 농산물 출하"@ko ;
+    ncs:hasCode "2401030410_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030411_16v1 a owl:Class ;
+    rdfs:label "11. 농산물 수송관리"@ko ;
+    ncs:hasCode "2401030411_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030412_16v1 a owl:Class ;
+    rdfs:label "12. 농산물 품질평가"@ko ;
+    ncs:hasCode "2401030412_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030413_16v1 a owl:Class ;
+    rdfs:label "13. 소비지 상품 관리"@ko ;
+    ncs:hasCode "2401030413_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030414_16v1 a owl:Class ;
+    rdfs:label "14. 작업장 위생관리"@ko ;
+    ncs:hasCode "2401030414_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030415_22v2 a owl:Class ;
+    rdfs:label "15. 농산물 품질유지 시설장비 운용"@ko ;
+    ncs:hasCode "2401030415_22v2"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401030416_16v1 a owl:Class ;
+    rdfs:label "16. 농산물 인증관리"@ko ;
+    ncs:hasCode "2401030416_16v1"^^xsd:string ;
+    rdfs:subClassOf ncs:04._농산물품질관리 .
+
+ncs:2401040107_19v3 a owl:Class ;
+    rdfs:label "07. 화훼장식 배송유통 관리"@ko ;
+    ncs:hasCode "2401040107_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040108_14v1 a owl:Class ;
+    rdfs:label "08. 화훼장식 매장 운영 관리"@ko ;
+    ncs:hasCode "2401040108_14v1"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040109_19v2 a owl:Class ;
+    rdfs:label "09. 화훼장식 신상품개발"@ko ;
+    ncs:hasCode "2401040109_19v2"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040111_19v3 a owl:Class ;
+    rdfs:label "11. 화훼장식 기초조사"@ko ;
+    ncs:hasCode "2401040111_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040112_19v3 a owl:Class ;
+    rdfs:label "12. 화훼장식 상품기획"@ko ;
+    ncs:hasCode "2401040112_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040113_19v3 a owl:Class ;
+    rdfs:label "13. 화훼장식 절화상품 재료 구매"@ko ;
+    ncs:hasCode "2401040113_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040114_19v3 a owl:Class ;
+    rdfs:label "14. 화훼장식 절화 기본상품 제작"@ko ;
+    ncs:hasCode "2401040114_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040115_19v3 a owl:Class ;
+    rdfs:label "15. 화훼장식 절화 응용상품 제작"@ko ;
+    ncs:hasCode "2401040115_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040116_19v4 a owl:Class ;
+    rdfs:label "16. 화훼장식 절화상품 포장"@ko ;
+    ncs:hasCode "2401040116_19v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040117_19v3 a owl:Class ;
+    rdfs:label "17. 화훼장식 분화상품 재료 구매"@ko ;
+    ncs:hasCode "2401040117_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040118_19v3 a owl:Class ;
+    rdfs:label "18. 화훼장식 식물 관리"@ko ;
+    ncs:hasCode "2401040118_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040119_19v3 a owl:Class ;
+    rdfs:label "19. 화훼장식 분화상품 제작"@ko ;
+    ncs:hasCode "2401040119_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040120_19v4 a owl:Class ;
+    rdfs:label "20. 화훼장식 분화상품 포장"@ko ;
+    ncs:hasCode "2401040120_19v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040121_19v3 a owl:Class ;
+    rdfs:label "21. 화훼장식 가공화상품 재료 구매"@ko ;
+    ncs:hasCode "2401040121_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040122_19v3 a owl:Class ;
+    rdfs:label "22. 화훼장식 가공화 기본상품 제작"@ko ;
+    ncs:hasCode "2401040122_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040123_19v3 a owl:Class ;
+    rdfs:label "23. 화훼장식 가공화 응용상품 제작"@ko ;
+    ncs:hasCode "2401040123_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040124_19v4 a owl:Class ;
+    rdfs:label "24. 화훼장식 가공화 상품 포장"@ko ;
+    ncs:hasCode "2401040124_19v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040125_19v3 a owl:Class ;
+    rdfs:label "25. 화훼장식 상품 전시·홍보"@ko ;
+    ncs:hasCode "2401040125_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040126_19v3 a owl:Class ;
+    rdfs:label "26. 화훼장식 상품 광고"@ko ;
+    ncs:hasCode "2401040126_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040127_19v4 a owl:Class ;
+    rdfs:label "27. 화훼장식 매장 디스플레이"@ko ;
+    ncs:hasCode "2401040127_19v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040128_19v3 a owl:Class ;
+    rdfs:label "28. 화훼장식 상품 판매"@ko ;
+    ncs:hasCode "2401040128_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040129_19v3 a owl:Class ;
+    rdfs:label "29. 화훼장식 상품 관리"@ko ;
+    ncs:hasCode "2401040129_19v3"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040131_19v4 a owl:Class ;
+    rdfs:label "31. 화훼장식 한국형 디자인"@ko ;
+    ncs:hasCode "2401040131_19v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040132_19v4 a owl:Class ;
+    rdfs:label "32. 화훼장식 서양형 디자인"@ko ;
+    ncs:hasCode "2401040132_19v4"^^xsd:string ;
+    rdfs:subClassOf ncs:01._단위화훼장식 .
+
+ncs:2401040201_24v2 a owl:Class ;
+    rdfs:label "01. 공간화훼장식 기획"@ko ;
+    ncs:hasCode "2401040201_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040202_24v2 a owl:Class ;
+    rdfs:label "02. 공간화훼장식 현황조사"@ko ;
+    ncs:hasCode "2401040202_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040203_24v2 a owl:Class ;
+    rdfs:label "03. 공간화훼장식 표현"@ko ;
+    ncs:hasCode "2401040203_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040204_24v2 a owl:Class ;
+    rdfs:label "04. 공간화훼장식 기본구상"@ko ;
+    ncs:hasCode "2401040204_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040205_24v2 a owl:Class ;
+    rdfs:label "05. 공간화훼장식 계획"@ko ;
+    ncs:hasCode "2401040205_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040206_24v2 a owl:Class ;
+    rdfs:label "06. 공간화훼장식 설계"@ko ;
+    ncs:hasCode "2401040206_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040207_24v2 a owl:Class ;
+    rdfs:label "07. 공간화훼장식 조성"@ko ;
+    ncs:hasCode "2401040207_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040208_24v2 a owl:Class ;
+    rdfs:label "08. 공간화훼장식 평가"@ko ;
+    ncs:hasCode "2401040208_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040209_17v1 a owl:Class ;
+    rdfs:label "09. 공간화훼장식 유지관리"@ko ;
+    ncs:hasCode "2401040209_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040210_17v1 a owl:Class ;
+    rdfs:label "10. 결혼공간 화훼장식"@ko ;
+    ncs:hasCode "2401040210_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040211_24v2 a owl:Class ;
+    rdfs:label "11. 장례공간 화훼장식"@ko ;
+    ncs:hasCode "2401040211_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040212_24v2 a owl:Class ;
+    rdfs:label "12. 파티이벤트공간 화훼장식"@ko ;
+    ncs:hasCode "2401040212_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040213_17v1 a owl:Class ;
+    rdfs:label "13. 전시박람회공간 화훼장식"@ko ;
+    ncs:hasCode "2401040213_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040214_17v1 a owl:Class ;
+    rdfs:label "14. 종교공간 화훼장식"@ko ;
+    ncs:hasCode "2401040214_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040215_17v1 a owl:Class ;
+    rdfs:label "15. 상업공간 화훼장식"@ko ;
+    ncs:hasCode "2401040215_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040216_17v1 a owl:Class ;
+    rdfs:label "16. 실내정원 화훼장식"@ko ;
+    ncs:hasCode "2401040216_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040217_17v1 a owl:Class ;
+    rdfs:label "17. 주제정원 화훼장식"@ko ;
+    ncs:hasCode "2401040217_17v1"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:2401040218_24v2 a owl:Class ;
+    rdfs:label "18. 인공지반정원 화훼장식"@ko ;
+    ncs:hasCode "2401040218_24v2"^^xsd:string ;
+    rdfs:subClassOf ncs:02._공간화훼장식 .
+
+ncs:24._농림어업 a owl:Class ;
+    rdfs:label "24. 농림어업"@ko ;
+    rdfs:subClassOf ncs:NCS_Total .
+
+ncs:NCS_Total a owl:Class ;
+    rdfs:label "NCS 농업 분류 전체"@ko .
+
+ncs:04._화훼장식 a owl:Class ;
+    rdfs:label "04. 화훼장식"@ko ;
+    rdfs:subClassOf ncs:01._농업 .
+
+ncs:01._농업 a owl:Class ;
+    rdfs:label "01. 농업"@ko ;
+    rdfs:subClassOf ncs:24._농림어업 .
+
+ncs:02._종자생산_유통 a owl:Class ;
+    rdfs:label "02. 종자생산·유통"@ko ;
+    rdfs:subClassOf ncs:01._농업 .
+
+ncs:03._농촌개발 a owl:Class ;
+    rdfs:label "03. 농촌개발"@ko ;
+    rdfs:subClassOf ncs:01._농업 .
+
+ncs:01._작물재배 a owl:Class ;
+    rdfs:label "01. 작물재배"@ko ;
+    rdfs:subClassOf ncs:01._농업 .
+
+ncs:01._종자계획 a owl:Class ;
+    rdfs:label "01. 종자계획"@ko ;
+    rdfs:subClassOf ncs:02._종자생산_유통 .
+
+ncs:01._농촌체험상품개발 a owl:Class ;
+    rdfs:label "01. 농촌체험상품개발"@ko ;
+    rdfs:subClassOf ncs:03._농촌개발 .
+
+ncs:02._농촌체험시설운영 a owl:Class ;
+    rdfs:label "02. 농촌체험시설운영"@ko ;
+    rdfs:subClassOf ncs:03._농촌개발 .
+
+ncs:08._시설원예 a owl:Class ;
+    rdfs:label "08. 시설원예"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:09._유기재배 a owl:Class ;
+    rdfs:label "09. 유기재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:04._과수재배 a owl:Class ;
+    rdfs:label "04. 과수재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:04._종자유통보급 a owl:Class ;
+    rdfs:label "04. 종자유통보급"@ko ;
+    rdfs:subClassOf ncs:02._종자생산_유통 .
+
+ncs:05._화훼재배 a owl:Class ;
+    rdfs:label "05. 화훼재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:03._농업환경개선 a owl:Class ;
+    rdfs:label "03. 농업환경개선"@ko ;
+    rdfs:subClassOf ncs:03._농촌개발 .
+
+ncs:02._전작재배 a owl:Class ;
+    rdfs:label "02. 전작재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:06._버섯재배 a owl:Class ;
+    rdfs:label "06. 버섯재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:01._수도작재배 a owl:Class ;
+    rdfs:label "01. 수도작재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:03._채소재배 a owl:Class ;
+    rdfs:label "03. 채소재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:04._농산물품질관리 a owl:Class ;
+    rdfs:label "04. 농산물품질관리"@ko ;
+    rdfs:subClassOf ncs:03._농촌개발 .
+
+ncs:07._특용작물재배 a owl:Class ;
+    rdfs:label "07. 특용작물재배"@ko ;
+    rdfs:subClassOf ncs:01._작물재배 .
+
+ncs:02._공간화훼장식 a owl:Class ;
+    rdfs:label "02. 공간화훼장식"@ko ;
+    rdfs:subClassOf ncs:04._화훼장식 .
+
+ncs:02._육종 a owl:Class ;
+    rdfs:label "02. 육종"@ko ;
+    rdfs:subClassOf ncs:02._종자생산_유통 .
+
+ncs:03._종자생산 a owl:Class ;
+    rdfs:label "03. 종자생산"@ko ;
+    rdfs:subClassOf ncs:02._종자생산_유통 .
+
+ncs:01._단위화훼장식 a owl:Class ;
+    rdfs:label "01. 단위화훼장식"@ko ;
+    rdfs:subClassOf ncs:04._화훼장식 .
+

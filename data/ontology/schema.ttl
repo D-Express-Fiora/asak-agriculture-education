@@ -1,0 +1,196 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# [중요] 여기 두 줄을 모든 파일에서 똑같이 맞춰야 함!
+@prefix ncs: <http://example.org/ncs/agriculture#> .
+@prefix ex: <http://example.org/agriculture/> .
+
+# ============================================================
+# 농업 교육 지식그래프 스키마 (Agriculture Education Knowledge Graph Schema)
+# ============================================================
+
+# ============================================================
+# CLASSES (클래스 정의)
+# ============================================================
+
+# --- 교육 콘텐츠 ---
+ncs:Education a rdfs:Class ;
+    rdfs:label "교육 콘텐츠"@ko ;
+    rdfs:label "Education Content"@en ;
+    rdfs:comment "농업 교육 강의 정보"@ko .
+
+# --- 작물 ---
+ex:Crop a rdfs:Class ;
+    rdfs:label "작물"@ko ;
+    rdfs:label "Crop"@en ;
+    rdfs:comment "재배 가능한 농작물"@ko .
+
+# --- 주제 ---
+ex:Topic a rdfs:Class ;
+    rdfs:label "주제"@ko ;
+    rdfs:label "Topic"@en ;
+    rdfs:comment "교육 콘텐츠의 주제 분류"@ko .
+
+# --- 농업 기술 ---
+ex:AgriTech a rdfs:Class ;
+    rdfs:label "농업기술"@ko ;
+    rdfs:label "Agricultural Technology"@en ;
+    rdfs:comment "농업 재배 및 관리 기술"@ko .
+
+# --- 재배 방식 ---
+ex:CultivationMode a rdfs:Class ;
+    rdfs:label "재배방식"@ko ;
+    rdfs:label "Cultivation Mode"@en ;
+    rdfs:comment "작물의 재배 환경 및 방식"@ko .
+
+# --- NCS 역량체계 (대분류) ---
+ncs:NCSCompetency a rdfs:Class ;
+    rdfs:label "NCS 역량"@ko ;
+    rdfs:label "NCS Competency"@en ;
+    rdfs:comment "국가직무능력표준 농업 분야 역량 분류"@ko .
+
+# --- NCS 능력단위 (소분류) ---
+ncs:NCSUnit a rdfs:Class ;
+    rdfs:label "NCS 능력단위"@ko ;
+    rdfs:label "NCS Unit"@en ;
+    rdfs:comment "NCS 역량의 세부 능력단위"@ko ;
+    rdfs:subClassOf ncs:NCSCompetency .
+
+# ============================================================
+# OBJECT PROPERTIES (관계 정의)
+# ============================================================
+
+# --- Education → Crop ---
+ex:related_to a owl:ObjectProperty ;
+    rdfs:label "관련됨"@ko ;
+    rdfs:label "related to"@en ;
+    rdfs:comment "교육 콘텐츠가 특정 엔티티와 관련됨"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range [ owl:unionOf (ex:Crop ex:Topic ex:AgriTech ex:CultivationMode) ] .
+
+# --- Crop → NCS ---
+ex:requiresCompetency a owl:ObjectProperty ;
+    rdfs:label "필요 역량"@ko ;
+    rdfs:label "requires competency"@en ;
+    rdfs:comment "작물 재배에 필요한 NCS 역량"@ko ;
+    rdfs:domain ex:Crop ;
+    rdfs:range ncs:NCSCompetency .
+
+# --- Crop → CultivationMode ---
+ex:hasCultivationMode a owl:ObjectProperty ;
+    rdfs:label "재배방식"@ko ;
+    rdfs:label "has cultivation mode"@en ;
+    rdfs:comment "작물이 재배되는 방식"@ko ;
+    rdfs:domain ex:Crop ;
+    rdfs:range ex:CultivationMode .
+
+# --- NCS Unit → NCS Competency (상위 역량) ---
+rdfs:subClassOf a owl:ObjectProperty ;
+    rdfs:comment "NCS 능력단위가 속하는 상위 역량"@ko .
+
+# ============================================================
+# DATATYPE PROPERTIES (속성 정의)
+# ============================================================
+
+# --- 교육 콘텐츠 속성 ---
+ncs:Title a owl:DatatypeProperty ;
+    rdfs:label "강의명"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:string .
+
+ncs:Provider a owl:DatatypeProperty ;
+    rdfs:label "제공기관"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:string .
+
+ncs:Difficulty a owl:DatatypeProperty ;
+    rdfs:label "난이도"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:string .
+
+ncs:EduMethod a owl:DatatypeProperty ;
+    rdfs:label "교육방식"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:string .
+
+ncs:URL a owl:DatatypeProperty ;
+    rdfs:label "URL"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:anyURI .
+
+ncs:Cost a owl:DatatypeProperty ;
+    rdfs:label "비용"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:string .
+
+ncs:RecogHours a owl:DatatypeProperty ;
+    rdfs:label "인정시간"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:string .
+
+ncs:Start a owl:DatatypeProperty ;
+    rdfs:label "시작일"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:date .
+
+ncs:End a owl:DatatypeProperty ;
+    rdfs:label "종료일"@ko ;
+    rdfs:domain ncs:Education ;
+    rdfs:range xsd:date .
+
+# --- NCS 능력단위 속성 ---
+ncs:hasCode a owl:DatatypeProperty ;
+    rdfs:label "NCS 코드"@ko ;
+    rdfs:domain ncs:NCSUnit ;
+    rdfs:range xsd:string .
+
+# --- 공통 속성 ---
+rdfs:label a owl:DatatypeProperty ;
+    rdfs:label "라벨"@ko ;
+    rdfs:comment "엔티티의 표시 이름"@ko .
+
+# ============================================================
+# NCS 역량 대분류 (Instances)
+# ============================================================
+
+ncs:수도작재배 a ncs:NCSCompetency ;
+    rdfs:label "수도작재배"@ko .
+
+ncs:전작재배 a ncs:NCSCompetency ;
+    rdfs:label "전작재배"@ko .
+
+ncs:채소재배 a ncs:NCSCompetency ;
+    rdfs:label "채소재배"@ko .
+
+ncs:과수재배 a ncs:NCSCompetency ;
+    rdfs:label "과수재배"@ko .
+
+ncs:화훼재배 a ncs:NCSCompetency ;
+    rdfs:label "화훼재배"@ko .
+
+ncs:버섯재배 a ncs:NCSCompetency ;
+    rdfs:label "버섯재배"@ko .
+
+ncs:특용작물재배 a ncs:NCSCompetency ;
+    rdfs:label "특용작물재배"@ko .
+
+ncs:시설원예 a ncs:NCSCompetency ;
+    rdfs:label "시설원예"@ko .
+
+# ============================================================
+# 재배방식 (Instances)
+# ============================================================
+
+ex:Facility a ex:CultivationMode ;
+    rdfs:label "시설재배"@ko .
+
+ex:OpenField a ex:CultivationMode ;
+    rdfs:label "노지재배"@ko .
+
+ex:Paddy a ex:CultivationMode ;
+    rdfs:label "수도작(논)"@ko .
+
+ex:Upland a ex:CultivationMode ;
+    rdfs:label "밭작물"@ko .

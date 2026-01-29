@@ -1,0 +1,26 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# [중요] 여기 두 줄을 모든 파일에서 똑같이 맞춰야 함!
+@prefix ncs: <http://example.org/ncs/agriculture#> .
+@prefix ex: <http://example.org/agriculture/> .
+
+# --- Class Definition ---
+ex:CultivationMode a rdfs:Class ;
+    rdfs:label "재배방식"@ko .
+
+# --- Instances ---
+ex:Facility a ex:CultivationMode ;
+    rdfs:label "Facility"@ko .
+
+ex:OpenField a ex:CultivationMode ;
+    rdfs:label "OpenField"@ko .
+
+ex:Paddy a ex:CultivationMode ;
+    rdfs:label "Paddy"@ko .
+
+ex:Upland a ex:CultivationMode ;
+    rdfs:label "Upland"@ko .
+

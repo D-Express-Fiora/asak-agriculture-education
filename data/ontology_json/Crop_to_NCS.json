@@ -1,0 +1,964 @@
+[
+    {
+        "crop": "가루쌀",
+        "ncs_competency": [
+            "수도작재배"
+        ]
+    },
+    {
+        "crop": "가을배추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "감귤",
+        "ncs_competency": [
+            "과수재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "감자",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "감초",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "강낭콩",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "거베라",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "겉보리",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "결구상추양상추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "고구마",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "고랭지배추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "고추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "곤드레",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "곰취",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "국화",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "귀리",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "글라디올러스",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "기장",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "꽃도라지",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "꽃사과나무",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "꽃호박",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "난",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "네트멜론",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "노랑느타리",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "녹두",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "논벼",
+        "ncs_competency": [
+            "수도작재배"
+        ]
+    },
+    {
+        "crop": "느타리",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "느타리버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "느티만가닥버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "다래",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "단감",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "단옥수수",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "당귀",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "대추",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "대파",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "도라지",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "동부",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "들깨",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "딸기",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "땅콩",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "떫은감",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "마",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "마늘",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "만가닥버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "매실",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "맥문동",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "맥주보리",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "메밀",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "멜론",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "명이나물",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "무",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "무궁화",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "밀",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "박",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "배",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "배추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "백합나리",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "벼",
+        "ncs_competency": [
+            "수도작재배"
+        ]
+    },
+    {
+        "crop": "보리",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "복숭아",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "봄감자",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "부지갱이나물",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "분홍느타리",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "브로콜리녹색꽃양배추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "블루베리",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "비모란",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "뽕나무",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "사과",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "산나물",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "산딸기",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "산마늘",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "산야초",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "산양삼",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "산취선인장",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "삽주백출",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "상추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "새송이버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "소나무",
+        "ncs_competency": [
+            "화훼재배"
+        ]
+    },
+    {
+        "crop": "수박",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "수수",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "심비디움",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "쌀보리",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "씀바귀",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "아까시재목버섯장수버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "아마릴리스",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "애기사과",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "야콘",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "양배추",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "양송이",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "양파",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "어성초",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "억새",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "여름감자",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "여름양송이",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "여주",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "오니소갈럼",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "오렌지",
+        "ncs_competency": [
+            "과수재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "오미자",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "오이",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "오차드그라스",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "옥수수",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "와송",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "완두",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "왕송이",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "용담",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "원예작물",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "유채",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "이탈리안라이그라스",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "인삼",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "자두",
+        "ncs_competency": [
+            "과수재배"
+        ]
+    },
+    {
+        "crop": "자소엽",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "장류용콩",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "장미",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "전호나물",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "조",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "지황",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "차류",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "찰옥수수",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "참깨",
+        "ncs_competency": [
+            "특용작물재배"
+        ]
+    },
+    {
+        "crop": "참다래키위다래",
+        "ncs_competency": [
+            "과수재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "참외",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "철쭉",
+        "ncs_competency": [
+            "화훼재배"
+        ]
+    },
+    {
+        "crop": "청보리",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "총체벼",
+        "ncs_competency": [
+            "수도작재배"
+        ]
+    },
+    {
+        "crop": "취나물",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "카네이션",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "칼라",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "콩",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "콩나물콩",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "큰느타리",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "키위",
+        "ncs_competency": [
+            "과수재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "토마토",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "톨페스큐",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "통일형벼",
+        "ncs_competency": [
+            "수도작재배"
+        ]
+    },
+    {
+        "crop": "트리티케일라이밀",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "특수미",
+        "ncs_competency": [
+            "수도작재배"
+        ]
+    },
+    {
+        "crop": "파",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "파프리카",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "팔레높시스호접란",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "팥",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "팬지",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "팽이버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "페튜니아",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "포도",
+        "ncs_competency": [
+            "과수재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "포인세티아",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "표고버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    },
+    {
+        "crop": "풋고추",
+        "ncs_competency": [
+            "채소재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "프리지어",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "한지마늘",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "호밀",
+        "ncs_competency": [
+            "전작재배"
+        ]
+    },
+    {
+        "crop": "호박",
+        "ncs_competency": [
+            "채소재배"
+        ]
+    },
+    {
+        "crop": "호접란",
+        "ncs_competency": [
+            "화훼재배",
+            "시설원예"
+        ]
+    },
+    {
+        "crop": "흰목이버섯",
+        "ncs_competency": [
+            "버섯재배"
+        ]
+    }
+]

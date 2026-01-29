@@ -1,0 +1,104 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# [중요] 여기 두 줄을 모든 파일에서 똑같이 맞춰야 함!
+@prefix ncs: <http://example.org/ncs/agriculture#> .
+@prefix ex: <http://example.org/agriculture/> .
+
+# --- Class Definition ---
+ex:Topic a rdfs:Class ;
+    rdfs:label "주제"@ko .
+
+# --- Instances ---
+ex:6차산업 a ex:Topic ;
+    rdfs:label "6차산업"@ko .
+
+ex:ICT a ex:Topic ;
+    rdfs:label "ICT"@ko .
+
+ex:경영 a ex:Topic ;
+    rdfs:label "경영"@ko .
+
+ex:귀농 a ex:Topic ;
+    rdfs:label "귀농"@ko .
+
+ex:귀농귀촌 a ex:Topic ;
+    rdfs:label "귀농귀촌"@ko .
+
+ex:금융 a ex:Topic ;
+    rdfs:label "금융"@ko .
+
+ex:농기계 a ex:Topic ;
+    rdfs:label "농기계"@ko .
+
+ex:농촌관광 a ex:Topic ;
+    rdfs:label "농촌관광"@ko .
+
+ex:리더십 a ex:Topic ;
+    rdfs:label "리더십"@ko .
+
+ex:마케팅 a ex:Topic ;
+    rdfs:label "마케팅"@ko .
+
+ex:비료 a ex:Topic ;
+    rdfs:label "비료"@ko .
+
+ex:빅데이터 a ex:Topic ;
+    rdfs:label "빅데이터"@ko .
+
+ex:수출 a ex:Topic ;
+    rdfs:label "수출"@ko .
+
+ex:스마트팜 a ex:Topic ;
+    rdfs:label "스마트팜"@ko .
+
+ex:시설관리 a ex:Topic ;
+    rdfs:label "시설관리"@ko .
+
+ex:식품가공 a ex:Topic ;
+    rdfs:label "식품가공"@ko .
+
+ex:안전 a ex:Topic ;
+    rdfs:label "안전"@ko .
+
+ex:에너지 a ex:Topic ;
+    rdfs:label "에너지"@ko .
+
+ex:운전 a ex:Topic ;
+    rdfs:label "운전"@ko .
+
+ex:유통 a ex:Topic ;
+    rdfs:label "유통"@ko .
+
+ex:임업 a ex:Topic ;
+    rdfs:label "임업"@ko .
+
+ex:자금 a ex:Topic ;
+    rdfs:label "자금"@ko .
+
+ex:장비관리 a ex:Topic ;
+    rdfs:label "장비관리"@ko .
+
+ex:재해 a ex:Topic ;
+    rdfs:label "재해"@ko .
+
+ex:정책 a ex:Topic ;
+    rdfs:label "정책"@ko .
+
+ex:창업 a ex:Topic ;
+    rdfs:label "창업"@ko .
+
+ex:축산 a ex:Topic ;
+    rdfs:label "축산"@ko .
+
+ex:컨설팅 a ex:Topic ;
+    rdfs:label "컨설팅"@ko .
+
+ex:품질관리 a ex:Topic ;
+    rdfs:label "품질관리"@ko .
+
+ex:회계 a ex:Topic ;
+    rdfs:label "회계"@ko .
+

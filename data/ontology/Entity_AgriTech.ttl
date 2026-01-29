@@ -1,0 +1,362 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# [중요] 여기 두 줄을 모든 파일에서 똑같이 맞춰야 함!
+@prefix ncs: <http://example.org/ncs/agriculture#> .
+@prefix ex: <http://example.org/agriculture/> .
+
+# --- Class Definition ---
+ex:AgriTech a rdfs:Class ;
+    rdfs:label "농업기술"@ko .
+
+# --- Instances ---
+ex:EC_관리 a ex:AgriTech ;
+    rdfs:label "EC 관리"@ko .
+
+ex:pH a ex:AgriTech ;
+    rdfs:label "pH"@ko .
+
+ex:가공 a ex:AgriTech ;
+    rdfs:label "가공"@ko .
+
+ex:가지치기 a ex:AgriTech ;
+    rdfs:label "가지치기"@ko .
+
+ex:간벌 a ex:AgriTech ;
+    rdfs:label "간벌"@ko .
+
+ex:개량 a ex:AgriTech ;
+    rdfs:label "개량"@ko .
+
+ex:개화 a ex:AgriTech ;
+    rdfs:label "개화"@ko .
+
+ex:결실 a ex:AgriTech ;
+    rdfs:label "결실"@ko .
+
+ex:과수원_조성 a ex:AgriTech ;
+    rdfs:label "과수원 조성"@ko .
+
+ex:과실비대 a ex:AgriTech ;
+    rdfs:label "과실비대"@ko .
+
+ex:관리 a ex:AgriTech ;
+    rdfs:label "관리"@ko .
+
+ex:관비 a ex:AgriTech ;
+    rdfs:label "관비"@ko .
+
+ex:관수 a ex:AgriTech ;
+    rdfs:label "관수"@ko .
+
+ex:광 a ex:AgriTech ;
+    rdfs:label "광"@ko .
+
+ex:광_관리 a ex:AgriTech ;
+    rdfs:label "광 관리"@ko .
+
+ex:근권관리 a ex:AgriTech ;
+    rdfs:label "근권관리"@ko .
+
+ex:급액 a ex:AgriTech ;
+    rdfs:label "급액"@ko .
+
+ex:난방_관리 a ex:AgriTech ;
+    rdfs:label "난방 관리"@ko .
+
+ex:녹지삽 a ex:AgriTech ;
+    rdfs:label "녹지삽"@ko .
+
+ex:농산물우수관리인증제도 a ex:AgriTech ;
+    rdfs:label "농산물우수관리인증제도"@ko .
+
+ex:농약 a ex:AgriTech ;
+    rdfs:label "농약"@ko .
+
+ex:모주_관리 a ex:AgriTech ;
+    rdfs:label "모주 관리"@ko .
+
+ex:미생물 a ex:AgriTech ;
+    rdfs:label "미생물"@ko .
+
+ex:발아 a ex:AgriTech ;
+    rdfs:label "발아"@ko .
+
+ex:발정동기화 a ex:AgriTech ;
+    rdfs:label "발정동기화"@ko .
+
+ex:발효 a ex:AgriTech ;
+    rdfs:label "발효"@ko .
+
+ex:방풍 a ex:AgriTech ;
+    rdfs:label "방풍"@ko .
+
+ex:배수 a ex:AgriTech ;
+    rdfs:label "배수"@ko .
+
+ex:배양 a ex:AgriTech ;
+    rdfs:label "배양"@ko .
+
+ex:배양액_관리 a ex:AgriTech ;
+    rdfs:label "배양액 관리"@ko .
+
+ex:배지 a ex:AgriTech ;
+    rdfs:label "배지"@ko .
+
+ex:번식 a ex:AgriTech ;
+    rdfs:label "번식"@ko .
+
+ex:병해충 a ex:AgriTech ;
+    rdfs:label "병해충"@ko .
+
+ex:보온 a ex:AgriTech ;
+    rdfs:label "보온"@ko .
+
+ex:비료 a ex:AgriTech ;
+    rdfs:label "비료"@ko .
+
+ex:사료 a ex:AgriTech ;
+    rdfs:label "사료"@ko .
+
+ex:사양 a ex:AgriTech ;
+    rdfs:label "사양"@ko .
+
+ex:사육 a ex:AgriTech ;
+    rdfs:label "사육"@ko .
+
+ex:삽목 a ex:AgriTech ;
+    rdfs:label "삽목"@ko .
+
+ex:상토 a ex:AgriTech ;
+    rdfs:label "상토"@ko .
+
+ex:생리장해 a ex:AgriTech ;
+    rdfs:label "생리장해"@ko .
+
+ex:생육 a ex:AgriTech ;
+    rdfs:label "생육"@ko .
+
+ex:생장상_관리 a ex:AgriTech ;
+    rdfs:label "생장상 관리"@ko .
+
+ex:선별 a ex:AgriTech ;
+    rdfs:label "선별"@ko .
+
+ex:수경재배 a ex:AgriTech ;
+    rdfs:label "수경재배"@ko .
+
+ex:수분 a ex:AgriTech ;
+    rdfs:label "수분"@ko .
+
+ex:수세_관리 a ex:AgriTech ;
+    rdfs:label "수세 관리"@ko .
+
+ex:수정 a ex:AgriTech ;
+    rdfs:label "수정"@ko .
+
+ex:수형 a ex:AgriTech ;
+    rdfs:label "수형"@ko .
+
+ex:수확 a ex:AgriTech ;
+    rdfs:label "수확"@ko .
+
+ex:수확_후_관리 a ex:AgriTech ;
+    rdfs:label "수확 후 관리"@ko .
+
+ex:숙지삽 a ex:AgriTech ;
+    rdfs:label "숙지삽"@ko .
+
+ex:순지르기 a ex:AgriTech ;
+    rdfs:label "순지르기"@ko .
+
+ex:스마트팜 a ex:AgriTech ;
+    rdfs:label "스마트팜"@ko .
+
+ex:시비 a ex:AgriTech ;
+    rdfs:label "시비"@ko .
+
+ex:시설관리 a ex:AgriTech ;
+    rdfs:label "시설관리"@ko .
+
+ex:식품가공 a ex:AgriTech ;
+    rdfs:label "식품가공"@ko .
+
+ex:양분 a ex:AgriTech ;
+    rdfs:label "양분"@ko .
+
+ex:양수분 a ex:AgriTech ;
+    rdfs:label "양수분"@ko .
+
+ex:양액_관리 a ex:AgriTech ;
+    rdfs:label "양액 관리"@ko .
+
+ex:양액재배 a ex:AgriTech ;
+    rdfs:label "양액재배"@ko .
+
+ex:연작장해 a ex:AgriTech ;
+    rdfs:label "연작장해"@ko .
+
+ex:예냉처리 a ex:AgriTech ;
+    rdfs:label "예냉처리"@ko .
+
+ex:예찰 a ex:AgriTech ;
+    rdfs:label "예찰"@ko .
+
+ex:온도 a ex:AgriTech ;
+    rdfs:label "온도"@ko .
+
+ex:온습도_관리 a ex:AgriTech ;
+    rdfs:label "온습도 관리"@ko .
+
+ex:유기농 a ex:AgriTech ;
+    rdfs:label "유기농"@ko .
+
+ex:유인 a ex:AgriTech ;
+    rdfs:label "유인"@ko .
+
+ex:육묘 a ex:AgriTech ;
+    rdfs:label "육묘"@ko .
+
+ex:육종 a ex:AgriTech ;
+    rdfs:label "육종"@ko .
+
+ex:이랑 a ex:AgriTech ;
+    rdfs:label "이랑"@ko .
+
+ex:이산화염소 a ex:AgriTech ;
+    rdfs:label "이산화염소"@ko .
+
+ex:인공수분 a ex:AgriTech ;
+    rdfs:label "인공수분"@ko .
+
+ex:인공수정 a ex:AgriTech ;
+    rdfs:label "인공수정"@ko .
+
+ex:일장조절 a ex:AgriTech ;
+    rdfs:label "일장조절"@ko .
+
+ex:작물재배 a ex:AgriTech ;
+    rdfs:label "작물재배"@ko .
+
+ex:장비관리 a ex:AgriTech ;
+    rdfs:label "장비관리"@ko .
+
+ex:재배 a ex:AgriTech ;
+    rdfs:label "재배"@ko .
+
+ex:재배관리 a ex:AgriTech ;
+    rdfs:label "재배관리"@ko .
+
+ex:재배기술 a ex:AgriTech ;
+    rdfs:label "재배기술"@ko .
+
+ex:재식 a ex:AgriTech ;
+    rdfs:label "재식"@ko .
+
+ex:재해_관리 a ex:AgriTech ;
+    rdfs:label "재해 관리"@ko .
+
+ex:저장 a ex:AgriTech ;
+    rdfs:label "저장"@ko .
+
+ex:적과 a ex:AgriTech ;
+    rdfs:label "적과"@ko .
+
+ex:적심 a ex:AgriTech ;
+    rdfs:label "적심"@ko .
+
+ex:적엽 a ex:AgriTech ;
+    rdfs:label "적엽"@ko .
+
+ex:전정 a ex:AgriTech ;
+    rdfs:label "전정"@ko .
+
+ex:전지 a ex:AgriTech ;
+    rdfs:label "전지"@ko .
+
+ex:접목 a ex:AgriTech ;
+    rdfs:label "접목"@ko .
+
+ex:정밀농업 a ex:AgriTech ;
+    rdfs:label "정밀농업"@ko .
+
+ex:정식 a ex:AgriTech ;
+    rdfs:label "정식"@ko .
+
+ex:제어점 a ex:AgriTech ;
+    rdfs:label "제어점"@ko .
+
+ex:제초 a ex:AgriTech ;
+    rdfs:label "제초"@ko .
+
+ex:종균 a ex:AgriTech ;
+    rdfs:label "종균"@ko .
+
+ex:지주_작업 a ex:AgriTech ;
+    rdfs:label "지주 작업"@ko .
+
+ex:질병_관리 a ex:AgriTech ;
+    rdfs:label "질병 관리"@ko .
+
+ex:착과 a ex:AgriTech ;
+    rdfs:label "착과"@ko .
+
+ex:초세_관리 a ex:AgriTech ;
+    rdfs:label "초세 관리"@ko .
+
+ex:촉진 a ex:AgriTech ;
+    rdfs:label "촉진"@ko .
+
+ex:친환경_재배 a ex:AgriTech ;
+    rdfs:label "친환경 재배"@ko .
+
+ex:토양 a ex:AgriTech ;
+    rdfs:label "토양"@ko .
+
+ex:토양_관리 a ex:AgriTech ;
+    rdfs:label "토양 관리"@ko .
+
+ex:토양_소독 a ex:AgriTech ;
+    rdfs:label "토양 소독"@ko .
+
+ex:토양분석 a ex:AgriTech ;
+    rdfs:label "토양분석"@ko .
+
+ex:파종 a ex:AgriTech ;
+    rdfs:label "파종"@ko .
+
+ex:포장 a ex:AgriTech ;
+    rdfs:label "포장"@ko .
+
+ex:품종 a ex:AgriTech ;
+    rdfs:label "품종"@ko .
+
+ex:피복 a ex:AgriTech ;
+    rdfs:label "피복"@ko .
+
+ex:화수조절 a ex:AgriTech ;
+    rdfs:label "화수조절"@ko .
+
+ex:화아분화 a ex:AgriTech ;
+    rdfs:label "화아분화"@ko .
+
+ex:환경관리 a ex:AgriTech ;
+    rdfs:label "환경관리"@ko .
+
+ex:환경조성 a ex:AgriTech ;
+    rdfs:label "환경조성"@ko .
+
+ex:환기 a ex:AgriTech ;
+    rdfs:label "환기"@ko .
+
+ex:휘묻이 a ex:AgriTech ;
+    rdfs:label "휘묻이"@ko .
+
+ex:휴면성 a ex:AgriTech ;
+    rdfs:label "휴면성"@ko .
+
+ex:흡수 a ex:AgriTech ;
+    rdfs:label "흡수"@ko .
+

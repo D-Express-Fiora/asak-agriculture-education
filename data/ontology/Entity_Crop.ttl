@@ -1,0 +1,476 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# [중요] 여기 두 줄을 모든 파일에서 똑같이 맞춰야 함!
+@prefix ncs: <http://example.org/ncs/agriculture#> .
+@prefix ex: <http://example.org/agriculture/> .
+
+# --- Class Definition ---
+ex:Crop a rdfs:Class ; 
+    rdfs:label "작물"@ko .
+
+# --- Instances ---
+ex:가루쌀 a ex:Crop ;
+    rdfs:label "가루쌀"@ko .
+
+ex:가을배추 a ex:Crop ;
+    rdfs:label "가을배추"@ko .
+
+ex:감귤 a ex:Crop ;
+    rdfs:label "감귤"@ko .
+
+ex:감자 a ex:Crop ;
+    rdfs:label "감자"@ko .
+
+ex:감초 a ex:Crop ;
+    rdfs:label "감초"@ko .
+
+ex:강낭콩 a ex:Crop ;
+    rdfs:label "강낭콩"@ko .
+
+ex:거베라 a ex:Crop ;
+    rdfs:label "거베라"@ko .
+
+ex:겉보리 a ex:Crop ;
+    rdfs:label "겉보리"@ko .
+
+ex:결구상추양상추 a ex:Crop ;
+    rdfs:label "결구상추양상추"@ko .
+
+ex:고구마 a ex:Crop ;
+    rdfs:label "고구마"@ko .
+
+ex:고랭지배추 a ex:Crop ;
+    rdfs:label "고랭지배추"@ko .
+
+ex:고추 a ex:Crop ;
+    rdfs:label "고추"@ko .
+
+ex:곤드레 a ex:Crop ;
+    rdfs:label "곤드레"@ko .
+
+ex:곰취 a ex:Crop ;
+    rdfs:label "곰취"@ko .
+
+ex:국화 a ex:Crop ;
+    rdfs:label "국화"@ko .
+
+ex:귀리 a ex:Crop ;
+    rdfs:label "귀리"@ko .
+
+ex:글라디올러스 a ex:Crop ;
+    rdfs:label "글라디올러스"@ko .
+
+ex:기장 a ex:Crop ;
+    rdfs:label "기장"@ko .
+
+ex:꽃도라지 a ex:Crop ;
+    rdfs:label "꽃도라지"@ko .
+
+ex:꽃사과나무 a ex:Crop ;
+    rdfs:label "꽃사과나무"@ko .
+
+ex:꽃호박 a ex:Crop ;
+    rdfs:label "꽃호박"@ko .
+
+ex:난 a ex:Crop ;
+    rdfs:label "난"@ko .
+
+ex:네트멜론 a ex:Crop ;
+    rdfs:label "네트멜론"@ko .
+
+ex:노랑느타리 a ex:Crop ;
+    rdfs:label "노랑느타리"@ko .
+
+ex:녹두 a ex:Crop ;
+    rdfs:label "녹두"@ko .
+
+ex:논벼 a ex:Crop ;
+    rdfs:label "논벼"@ko .
+
+ex:느타리 a ex:Crop ;
+    rdfs:label "느타리"@ko .
+
+ex:느타리버섯 a ex:Crop ;
+    rdfs:label "느타리버섯"@ko .
+
+ex:느티만가닥버섯 a ex:Crop ;
+    rdfs:label "느티만가닥버섯"@ko .
+
+ex:다래 a ex:Crop ;
+    rdfs:label "다래"@ko .
+
+ex:단감 a ex:Crop ;
+    rdfs:label "단감"@ko .
+
+ex:단옥수수 a ex:Crop ;
+    rdfs:label "단옥수수"@ko .
+
+ex:당귀 a ex:Crop ;
+    rdfs:label "당귀"@ko .
+
+ex:대추 a ex:Crop ;
+    rdfs:label "대추"@ko .
+
+ex:대파 a ex:Crop ;
+    rdfs:label "대파"@ko .
+
+ex:도라지 a ex:Crop ;
+    rdfs:label "도라지"@ko .
+
+ex:동부 a ex:Crop ;
+    rdfs:label "동부"@ko .
+
+ex:들깨 a ex:Crop ;
+    rdfs:label "들깨"@ko .
+
+ex:딸기 a ex:Crop ;
+    rdfs:label "딸기"@ko .
+
+ex:땅콩 a ex:Crop ;
+    rdfs:label "땅콩"@ko .
+
+ex:떫은감 a ex:Crop ;
+    rdfs:label "떫은감"@ko .
+
+ex:마 a ex:Crop ;
+    rdfs:label "마"@ko .
+
+ex:마늘 a ex:Crop ;
+    rdfs:label "마늘"@ko .
+
+ex:만가닥버섯 a ex:Crop ;
+    rdfs:label "만가닥버섯"@ko .
+
+ex:매실 a ex:Crop ;
+    rdfs:label "매실"@ko .
+
+ex:맥문동 a ex:Crop ;
+    rdfs:label "맥문동"@ko .
+
+ex:맥주보리 a ex:Crop ;
+    rdfs:label "맥주보리"@ko .
+
+ex:메밀 a ex:Crop ;
+    rdfs:label "메밀"@ko .
+
+ex:멜론 a ex:Crop ;
+    rdfs:label "멜론"@ko .
+
+ex:명이나물 a ex:Crop ;
+    rdfs:label "명이나물"@ko .
+
+ex:무 a ex:Crop ;
+    rdfs:label "무"@ko .
+
+ex:무궁화 a ex:Crop ;
+    rdfs:label "무궁화"@ko .
+
+ex:밀 a ex:Crop ;
+    rdfs:label "밀"@ko .
+
+ex:박 a ex:Crop ;
+    rdfs:label "박"@ko .
+
+ex:배 a ex:Crop ;
+    rdfs:label "배"@ko .
+
+ex:배추 a ex:Crop ;
+    rdfs:label "배추"@ko .
+
+ex:백합나리 a ex:Crop ;
+    rdfs:label "백합나리"@ko .
+
+ex:버섯 a ex:Crop ;
+    rdfs:label "버섯"@ko .
+
+ex:벼 a ex:Crop ;
+    rdfs:label "벼"@ko .
+
+ex:보리 a ex:Crop ;
+    rdfs:label "보리"@ko .
+
+ex:복숭아 a ex:Crop ;
+    rdfs:label "복숭아"@ko .
+
+ex:봄감자 a ex:Crop ;
+    rdfs:label "봄감자"@ko .
+
+ex:부지갱이나물 a ex:Crop ;
+    rdfs:label "부지갱이나물"@ko .
+
+ex:분홍느타리 a ex:Crop ;
+    rdfs:label "분홍느타리"@ko .
+
+ex:브로콜리녹색꽃양배추 a ex:Crop ;
+    rdfs:label "브로콜리녹색꽃양배추"@ko .
+
+ex:블루베리 a ex:Crop ;
+    rdfs:label "블루베리"@ko .
+
+ex:비모란 a ex:Crop ;
+    rdfs:label "비모란"@ko .
+
+ex:뽕나무 a ex:Crop ;
+    rdfs:label "뽕나무"@ko .
+
+ex:사과 a ex:Crop ;
+    rdfs:label "사과"@ko .
+
+ex:산나물 a ex:Crop ;
+    rdfs:label "산나물"@ko .
+
+ex:산딸기 a ex:Crop ;
+    rdfs:label "산딸기"@ko .
+
+ex:산마늘 a ex:Crop ;
+    rdfs:label "산마늘"@ko .
+
+ex:산야초 a ex:Crop ;
+    rdfs:label "산야초"@ko .
+
+ex:산양삼 a ex:Crop ;
+    rdfs:label "산양삼"@ko .
+
+ex:산취선인장 a ex:Crop ;
+    rdfs:label "산취선인장"@ko .
+
+ex:삽주백출 a ex:Crop ;
+    rdfs:label "삽주백출"@ko .
+
+ex:상추 a ex:Crop ;
+    rdfs:label "상추"@ko .
+
+ex:새송이버섯 a ex:Crop ;
+    rdfs:label "새송이버섯"@ko .
+
+ex:소나무 a ex:Crop ;
+    rdfs:label "소나무"@ko .
+
+ex:수박 a ex:Crop ;
+    rdfs:label "수박"@ko .
+
+ex:수수 a ex:Crop ;
+    rdfs:label "수수"@ko .
+
+ex:심비디움 a ex:Crop ;
+    rdfs:label "심비디움"@ko .
+
+ex:쌀보리 a ex:Crop ;
+    rdfs:label "쌀보리"@ko .
+
+ex:씀바귀 a ex:Crop ;
+    rdfs:label "씀바귀"@ko .
+
+ex:아까시재목버섯장수버섯 a ex:Crop ;
+    rdfs:label "아까시재목버섯장수버섯"@ko .
+
+ex:아마릴리스 a ex:Crop ;
+    rdfs:label "아마릴리스"@ko .
+
+ex:애기사과 a ex:Crop ;
+    rdfs:label "애기사과"@ko .
+
+ex:야콘 a ex:Crop ;
+    rdfs:label "야콘"@ko .
+
+ex:양배추 a ex:Crop ;
+    rdfs:label "양배추"@ko .
+
+ex:양송이 a ex:Crop ;
+    rdfs:label "양송이"@ko .
+
+ex:양파 a ex:Crop ;
+    rdfs:label "양파"@ko .
+
+ex:어성초 a ex:Crop ;
+    rdfs:label "어성초"@ko .
+
+ex:억새 a ex:Crop ;
+    rdfs:label "억새"@ko .
+
+ex:여름감자 a ex:Crop ;
+    rdfs:label "여름감자"@ko .
+
+ex:여름양송이 a ex:Crop ;
+    rdfs:label "여름양송이"@ko .
+
+ex:여주 a ex:Crop ;
+    rdfs:label "여주"@ko .
+
+ex:오니소갈럼 a ex:Crop ;
+    rdfs:label "오니소갈럼"@ko .
+
+ex:오렌지 a ex:Crop ;
+    rdfs:label "오렌지"@ko .
+
+ex:오미자 a ex:Crop ;
+    rdfs:label "오미자"@ko .
+
+ex:오이 a ex:Crop ;
+    rdfs:label "오이"@ko .
+
+ex:오차드그라스 a ex:Crop ;
+    rdfs:label "오차드그라스"@ko .
+
+ex:옥수수 a ex:Crop ;
+    rdfs:label "옥수수"@ko .
+
+ex:와송 a ex:Crop ;
+    rdfs:label "와송"@ko .
+
+ex:완두 a ex:Crop ;
+    rdfs:label "완두"@ko .
+
+ex:왕송이 a ex:Crop ;
+    rdfs:label "왕송이"@ko .
+
+ex:용담 a ex:Crop ;
+    rdfs:label "용담"@ko .
+
+ex:원예작물 a ex:Crop ;
+    rdfs:label "원예작물"@ko .
+
+ex:유채 a ex:Crop ;
+    rdfs:label "유채"@ko .
+
+ex:이탈리안라이그라스 a ex:Crop ;
+    rdfs:label "이탈리안라이그라스"@ko .
+
+ex:인삼 a ex:Crop ;
+    rdfs:label "인삼"@ko .
+
+ex:자두 a ex:Crop ;
+    rdfs:label "자두"@ko .
+
+ex:자소엽 a ex:Crop ;
+    rdfs:label "자소엽"@ko .
+
+ex:장류용콩 a ex:Crop ;
+    rdfs:label "장류용콩"@ko .
+
+ex:장미 a ex:Crop ;
+    rdfs:label "장미"@ko .
+
+ex:전호나물 a ex:Crop ;
+    rdfs:label "전호나물"@ko .
+
+ex:조 a ex:Crop ;
+    rdfs:label "조"@ko .
+
+ex:지황 a ex:Crop ;
+    rdfs:label "지황"@ko .
+
+ex:차류 a ex:Crop ;
+    rdfs:label "차류"@ko .
+
+ex:찰옥수수 a ex:Crop ;
+    rdfs:label "찰옥수수"@ko .
+
+ex:참깨 a ex:Crop ;
+    rdfs:label "참깨"@ko .
+
+ex:참다래키위다래 a ex:Crop ;
+    rdfs:label "참다래키위다래"@ko .
+
+ex:참외 a ex:Crop ;
+    rdfs:label "참외"@ko .
+
+ex:철쭉 a ex:Crop ;
+    rdfs:label "철쭉"@ko .
+
+ex:청보리 a ex:Crop ;
+    rdfs:label "청보리"@ko .
+
+ex:총체벼 a ex:Crop ;
+    rdfs:label "총체벼"@ko .
+
+ex:취나물 a ex:Crop ;
+    rdfs:label "취나물"@ko .
+
+ex:카네이션 a ex:Crop ;
+    rdfs:label "카네이션"@ko .
+
+ex:칼라 a ex:Crop ;
+    rdfs:label "칼라"@ko .
+
+ex:콩 a ex:Crop ;
+    rdfs:label "콩"@ko .
+
+ex:콩나물콩 a ex:Crop ;
+    rdfs:label "콩나물콩"@ko .
+
+ex:큰느타리 a ex:Crop ;
+    rdfs:label "큰느타리"@ko .
+
+ex:키위 a ex:Crop ;
+    rdfs:label "키위"@ko .
+
+ex:토마토 a ex:Crop ;
+    rdfs:label "토마토"@ko .
+
+ex:톨페스큐 a ex:Crop ;
+    rdfs:label "톨페스큐"@ko .
+
+ex:통일형벼 a ex:Crop ;
+    rdfs:label "통일형벼"@ko .
+
+ex:트리티케일라이밀 a ex:Crop ;
+    rdfs:label "트리티케일라이밀"@ko .
+
+ex:특수미 a ex:Crop ;
+    rdfs:label "특수미"@ko .
+
+ex:파 a ex:Crop ;
+    rdfs:label "파"@ko .
+
+ex:파프리카 a ex:Crop ;
+    rdfs:label "파프리카"@ko .
+
+ex:팔레높시스호접란 a ex:Crop ;
+    rdfs:label "팔레높시스호접란"@ko .
+
+ex:팥 a ex:Crop ;
+    rdfs:label "팥"@ko .
+
+ex:팬지 a ex:Crop ;
+    rdfs:label "팬지"@ko .
+
+ex:팽이버섯 a ex:Crop ;
+    rdfs:label "팽이버섯"@ko .
+
+ex:페튜니아 a ex:Crop ;
+    rdfs:label "페튜니아"@ko .
+
+ex:포도 a ex:Crop ;
+    rdfs:label "포도"@ko .
+
+ex:포인세티아 a ex:Crop ;
+    rdfs:label "포인세티아"@ko .
+
+ex:표고버섯 a ex:Crop ;
+    rdfs:label "표고버섯"@ko .
+
+ex:풋고추 a ex:Crop ;
+    rdfs:label "풋고추"@ko .
+
+ex:프리지어 a ex:Crop ;
+    rdfs:label "프리지어"@ko .
+
+ex:한지마늘 a ex:Crop ;
+    rdfs:label "한지마늘"@ko .
+
+ex:호밀 a ex:Crop ;
+    rdfs:label "호밀"@ko .
+
+ex:호박 a ex:Crop ;
+    rdfs:label "호박"@ko .
+
+ex:호접란 a ex:Crop ;
+    rdfs:label "호접란"@ko .
+
+ex:흰목이버섯 a ex:Crop ;
+    rdfs:label "흰목이버섯"@ko .
+

@@ -1,0 +1,33 @@
+@prefix ex: <http://example.org/ex#> .
+@prefix ncs: <http://example.org/ncs/agriculture#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Facility a ex:CultivationMode ;
+    rdfs:label "시설재배"@ko ;
+    ex:isMethodFor ncs:버섯재배,
+        ncs:시설원예 .
+
+ex:OpenField a ex:CultivationMode ;
+    rdfs:label "노지재배"@ko ;
+    ex:isMethodFor ncs:채소재배,
+        ncs:과수재배,
+        ncs:화훼재배,
+        ncs:특용작물재배 .
+
+ex:Paddy a ex:CultivationMode ;
+    rdfs:label "수도작(논)"@ko ;
+    ex:isMethodFor ncs:수도작재배 .
+
+ex:Upland a ex:CultivationMode ;
+    rdfs:label "전작(밭)"@ko ;
+    ex:isMethodFor ncs:전작재배 .
+
+ex:isMethodFor a owl:ObjectProperty ;
+    rdfs:label "적용 대상 분류"@ko ;
+    rdfs:domain ex:CultivationMode ;
+    rdfs:range ncs:NCS_Total .
+
+ex:CultivationMode a owl:Class ;
+    rdfs:label "재배 방식"@ko .
+

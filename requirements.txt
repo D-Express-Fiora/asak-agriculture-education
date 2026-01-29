@@ -1,0 +1,31 @@
+# 농업교육 GraphRAG 오케스트레이터 - 의존성 패키지
+
+# === Core ===
+google-genai>=1.0.0          # Gemini API 클라이언트
+python-dotenv>=1.0.0         # 환경변수 관리
+tenacity>=8.2.0              # 재시도 로직
+
+# === RDF/SPARQL ===
+rdflib>=7.0.0                # RDF 그래프 처리 (SPARQL 쿼리 포함)
+
+# === Web Framework ===
+fastapi>=0.110.0             # REST API 서버
+uvicorn[standard]>=0.27.0    # ASGI 서버
+pydantic>=2.0.0              # 데이터 검증
+
+# === UI ===
+streamlit>=1.32.0            # 웹 UI 프레임워크
+
+# === Visualization ===
+pyvis>=0.3.2                 # 인터랙티브 네트워크 그래프 시각화
+
+# === Data Processing ===
+pandas>=2.0.0                # 데이터 처리
+tqdm>=4.66.0                 # 진행바
+
+# === Async/HTTP ===
+aiohttp>=3.9.0               # 비동기 HTTP
+httpx>=0.27.0                # HTTP 클라이언트
+
+# === Optional: External SPARQL Endpoint ===
+# SPARQLWrapper>=2.0.0       # 원격 SPARQL 엔드포인트 연결 (필요시 주석 해제)
